@@ -752,6 +752,85 @@ h1 span {
   letter-spacing: 0.07em;
 }
 
+.project-card + .project-card {
+  margin-top: 24px;
+}
+
+.route-map {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 300px;
+  height: 180px;
+  transform: translate(-50%, -50%);
+}
+
+.route-line {
+  position: absolute;
+  top: 50%;
+  right: 14px;
+  left: 14px;
+  border-top: 1px dashed rgba(199, 215, 177, 0.6);
+}
+
+.route-stop {
+  position: absolute;
+  top: calc(50% - 8px);
+  width: 16px;
+  height: 16px;
+  border: 1px solid #c9d7a4;
+  border-radius: 50%;
+  background: #244e40;
+}
+
+.route-stop span {
+  position: absolute;
+  top: 26px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: #9db0a1;
+  font-family: var(--mono);
+  font-size: 7px;
+  letter-spacing: 0.07em;
+  white-space: nowrap;
+}
+
+.stop-start {
+  left: 6px;
+}
+
+.stop-mid {
+  left: calc(50% - 8px);
+  width: 22px;
+  height: 22px;
+  top: calc(50% - 11px);
+  background: #c9d7a4;
+}
+
+.stop-mid span {
+  top: 32px;
+  color: #d6e0d1;
+}
+
+.stop-end {
+  right: 6px;
+}
+
+.route-badge {
+  position: absolute;
+  top: 6px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 6px 10px;
+  border: 1px solid rgba(205, 222, 180, 0.5);
+  background: #1d433a;
+  color: #d2dfb6;
+  font-family: var(--mono);
+  font-size: 8px;
+  letter-spacing: 0.07em;
+  white-space: nowrap;
+}
+
 .project-details {
   padding: 44px 43px 38px;
   display: flex;
